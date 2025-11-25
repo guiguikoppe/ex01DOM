@@ -1,0 +1,47 @@
+
+  .oculto {
+  display: none;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #d9e4f5, #f5f5f5);
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding-top: 40px;
+  margin: 0;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #4c8bf5;
+  color: white;
+  transition: 0.2s ease;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #2f6fe0;
+  transform: scale(1.05);
+}
+
+.card {
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 10px;
+  margin-top: 20px;
+  max-width: 320px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+  animation: surgir 0.3s ease;
+}
